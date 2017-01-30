@@ -1,6 +1,7 @@
 ## ISLR
 Linear regression
 K nearest neighbors
+
 |Name|Type|Comment|
 |----|----|-------|
 |Linear/polyomial regression|regression|w/ regularization|
