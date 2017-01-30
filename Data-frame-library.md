@@ -1,6 +1,9 @@
 This library is getting out of hand, just do the algos and don't try to build a relational database in js (not yet)
 
 
+***
+
+
 Take a look at R, Pandas, Julia and Spark's implementation of data frames. Most importantly, look at relational algebra based models.
 
 ### Creation
