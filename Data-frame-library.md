@@ -31,8 +31,12 @@ DataFrame.loadHTTP("source")
 -Select..., python style enhanced indexing (so the list containing columns references can be indexed like any other list)
 
 ***
+### Library usage
+    let df = new DataFrame([col1, col2, col3], {names:["name","age","gender"], types:["string","int","male|female"]})
+
+### Library design
     function DataFrame(columns, opts){
         let columns_ = columns;
-        let col_names_ = opts.col_names || null;
-        let col_types_ = opts.col_types || null;
+        let col_names_ = opts.names || null;
+        let col_types_ = opts.types || null;
     }
