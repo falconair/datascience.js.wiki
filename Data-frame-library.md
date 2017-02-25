@@ -39,6 +39,7 @@ DataFrame.loadHTTP("source")
 
     let df = new DataFrame([id, name, age, gend], {names:["id","name","age","gender"], types:["int","string","int","factor"]});
 
+
 ### Library design
     function DataFrame(columns, opts){
         let columns_ = columns;
