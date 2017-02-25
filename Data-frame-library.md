@@ -32,7 +32,12 @@ DataFrame.loadHTTP("source")
 
 ***
 ### Library usage
-    let df = new DataFrame([col1, col2, col3], {names:["name","age","gender"], types:["string","int","male|female"]})
+    let id = seq(1,4);
+    let name = ["homer", "marge", "bart", "lisa", "maggie"];
+    let age  = [35, 31, 12, 8, 2];
+    let gender = ["male", "female", "male", "female", "female"];
+
+    let df = new DataFrame([id, name, age, gend], {names:["id","name","age","gender"], types:["int","string","int","factor"]});
 
 ### Library design
     function DataFrame(columns, opts){
